@@ -1,0 +1,197 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+  <meta name="description" content="Tugas 3 - Perbandingan Bootstrap dan Tailwind CSS">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+  <meta name="author" content="[Nama Kamu]">
+  <meta name="generator" content="Eleventy v2.0.0">
+  <meta name="HandheldFriendly" content="true">
+  <title>Tugas 3: Perbandingan Framework CSS</title>
+  <link rel="stylesheet" href="css/theme.min.css">
+
+  <style>
+    /* Font 'Inter' dari template asli */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: local(''),
+        url('./fonts/inter-v12-latin-300.woff2') format('woff2'),
+        url('./fonts/inter-v12-latin-300.woff') format('woff');
+    }
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: local(''),
+        url('./fonts/inter-v12-latin-500.woff2') format('woff2'),
+        url('./fonts/inter-v12-latin-500.woff') format('woff');
+    }
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: local(''),
+        url('./fonts/inter-v12-latin-700.woff2') format('woff2'),
+        url('./fonts/inter-v12-latin-700.woff') format('woff');
+    }
+  </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navScroll">
+
+  <nav id="navScroll" class="navbar navbar-expand-lg navbar-light" tabindex="0">
+    <div class="container">
+      <a class="navbar-brand pe-4 fs-4" href="index.html">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-code-slash" viewBox="0 0 16 16">
+          <path d="M10.478 1.647a.5.5 0 1 0-.956.294l-4 13a.5.5 0 0 0 .956.294l4-13zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0zm6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0z" />
+        </svg>
+        <span class="ms-1 fw-bolder">RAfly Ahmad Muzaki</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#keahlian">
+              Keahlian
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#tentang-saya">
+              Tentang Saya
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#proyek">
+              Proyek
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="tugas3.html">
+              Tugas Essay
+            </a>
+          </li>
+        </ul>
+        <a href="https://github.com" target="_blank" aria-label="See my work on GitHub" class="link-dark pb-1 link-fancy me-2">
+          Lihat GitHub
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github ms-1" viewBox="0 0 16 16">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="py-vh-5 w-100" id="tugas3-content">
+      <div class="container">
+        <div class="row d-flex justify-content-center">
+          <div class="col-12 col-lg-10 col-xl-8">
+            
+            <h1 class="display-huge fw-bold border-bottom border-dark py-5" data-aos="fade-down">Perbandingan Bootstrap vs. Tailwind CSS</h1>
+            
+            <article class="py-5" data-aos="fade-up">
+                <h4 class="mt-4">Pendahuluan</h4>
+                <p class="lead">Dalam dunia pengembangan web, Bootstrap dan Tailwind CSS adalah dua framework CSS paling populer. Keduanya menawarkan cara untuk mempercepat pembuatan antarmuka, namun dengan filosofi yang sangat berbeda. Esai ini akan membandingkan keduanya berdasarkan pengalaman pengerjaan tugas: memodifikasi template Bootstrap dan membangun halaman dari nol dengan Tailwind CSS.</p>
+
+                <h4 class="mt-5">1. Kemudahan Penggunaan</h4>
+                <p>Bootstrap, sebagai framework berbasis komponen, sangat ramah bagi pemula. Pada Tugas 1, kita bisa dengan cepat memodifikasi template yang sudah ada. Komponen seperti <code>.navbar</code>, <code>.card</code>, dan <code>.btn</code> sudah memiliki gaya dan fungsionalitas bawaan. Kita hanya perlu mengubah konten dan beberapa kelas untuk personalisasi. Ini sangat mempercepat proses pembuatan prototipe atau situs standar.</p>
+                <p>Di sisi lain, Tailwind CSS menggunakan pendekatan *utility-first*. Awalnya mungkin terasa lebih rumit karena tidak ada komponen siap pakai. Seperti pada Tugas 2, kita harus membangun setiap elemen, misalnya sebuah tombol, dengan menggabungkan banyak kelas seperti <code>bg-blue-600</code>, <code>text-white</code>, <code>py-2</code>, <code>px-4</code>, <code>rounded</code>. Namun, setelah terbiasa, pendekatan ini menjadi sangat cepat karena kita tidak perlu berpindah ke file CSS terpisah.</p>
+
+                <h4 class="mt-5">2. Fleksibilitas dalam Desain</h4>
+                <p>Ini adalah perbedaan terbesar di antara keduanya. Bootstrap datang dengan sistem desain yang "beropini", yang membuat situs-situs Bootstrap seringkali terlihat mirip. Mengubah tampilan dasarnya bisa jadi pekerjaan yang merepotkan karena harus menimpa (override) gaya CSS yang ada. Fleksibilitasnya terbatas kecuali Anda mahir menggunakan Sass untuk kustomisasi.</p>
+                <p>Tailwind tidak memiliki gaya default sama sekali. Ia memberikan kebebasan penuh untuk menciptakan desain yang unik. Karena kita membangun segalanya dari kelas-kelas utilitas kecil, kita tidak pernah "melawan" framework. Hasil akhirnya, seperti pada landing page Tugas 2, bisa terlihat 100% custom dan sesuai dengan brand tanpa perlu menulis CSS manual.</p>
+
+                <h4 class="mt-5">3. Performance atau Kecepatan Loading</h4>
+                <p>File CSS Bootstrap mencakup semua gaya untuk semua komponennya, bahkan jika kita hanya menggunakan beberapa saja. Ini dapat membuat ukuran file CSS menjadi cukup besar. Sebaliknya, Tailwind CSS, saat digunakan dalam proses produksi, memiliki fitur "Purge" yang secara otomatis memindai file HTML kita dan menghapus semua kelas CSS yang tidak terpakai. Hasilnya adalah file CSS yang sangat kecil dan dioptimalkan, yang secara signifikan meningkatkan kecepatan loading halaman.</p>
+
+                <h4 class="mt-5">4. Kesimpulan dan Preferensi</h4>
+                <p>Setelah merasakan keduanya, pilihan framework sangat bergantung pada kebutuhan proyek. </p>
+                <ul>
+                    <li>Gunakan <strong>Bootstrap</strong> jika Anda perlu membuat website fungsional dengan cepat (misalnya, dashboard admin, website internal, atau prototipe) di mana desain yang unik bukanlah prioritas utama.</li>
+                    <li>Gunakan <strong>Tailwind CSS</strong> jika Anda membangun proyek yang menuntut desain custom, identitas brand yang kuat, dan performa yang optimal. Ini adalah pilihan superior untuk proyek jangka panjang yang membutuhkan fleksibilitas tinggi.</li>
+                </ul>
+                <p class="fw-bold mt-3">Secara pribadi, saya lebih menyukai Bootstrap, karena pendekatannya yang berbasis komponen. Sebagai pemula, saya bisa membangun halaman fungsional dengan cepat tanpa harus mendesain setiap elemen dari nol. Komponen siap pakai seperti .card dan .navbar sangat membantu mempercepat pekerjaan, sehingga saya bisa lebih fokus pada konten daripada styling detail.</p>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container small border-top">
+      <div class="row py-5 d-flex justify-content-between">
+        <div class="col-12 col-lg-6 col-xl-3 border-end p-5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-code-slash" viewBox="0 0 16 16">
+             <path d="M10.478 1.647a.5.5 0 1 0-.956.294l-4 13a.5.5 0 0 0 .956.294l4-13zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0zm6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0z" />
+          </svg>
+          <address class="text-secondary mt-3">
+            <strong>Rafly Ahmad Muzaki</strong><br>
+            Bandung, Indonesia<br>
+            <abbr title="Email">E:</abbr>
+            raflyahmadmuzaki14@gmail.com
+          </address>
+        </div>
+        <div class="col-12 col-lg-6 col-xl-3 border-end p-5">
+          <h3 class="h6 mb-3">Tugas Kuliah</h3>
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <a class="nav-link link-secondary ps-0" href="#">Desain & Pemrograman Web</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-secondary ps-0" href="#">UIN SGD Bandung</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-12 col-lg-6 col-xl-3 border-end p-5">
+          <h3 class="h6 mb-3">Link Cepat</h3>
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <a class="nav-link link-secondary ps-0" href="index.html#tentang-saya">Tentang Saya</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-secondary ps-0" href="index.html#keahlian">Keahlian</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-secondary ps-0" href="index.html#proyek">Proyek</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-12 col-lg-6 col-xl-3 p-5">
+          <h3 class="h6 mb-3">Halaman Lain</h3>
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <a class="nav-link link-secondary ps-0" href="register.html">Register</a>
+              <a class="nav-link link-secondary ps-0" href="content.html">Konten</a>
+              <a class="nav-link link-secondary ps-0" href="tugas.html">Tugas Esaay</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container text-center py-3 small">Template oleh <a href="https://templatedeck.com" class="link-fancy" target="_blank">templatedeck.com</a>. Dimodifikasi oleh Rafly Ahmad Muzaki.
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+    });
+  </script>
+</body>
+</html>
